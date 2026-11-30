@@ -58,7 +58,7 @@ jobs:
           tflint_version_file: .tflint-version
           cache: true
 
-      - uses: aws-actions/configure-aws-credentials@v6.3.0
+      - uses: aws-actions/configure-aws-credentials@v6.3.1
         with:
           role-to-assume: "${{ vars.TERRAFORM_ROLE_ARN }}"
           aws-region: "${{ env.TF_VAR_aws_region }}"
